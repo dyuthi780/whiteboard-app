@@ -170,3 +170,9 @@ body {
   cursor: pointer;
   background: transparent;
 }
+
+.active-tool {
+  background-color: #332b68;
+  color: white;
+  border: 2px solid #332b68;
+}
