@@ -57,7 +57,7 @@ body {
 /* Main layout */
 .main {
   display: flex;
-  min-height: calc(100vh - 75px);
+  height: calc(100vh - 75px);
   padding: 25px;
   gap: 22px;
 }
@@ -149,4 +149,24 @@ body {
   display: block;
   cursor: crosshair;
   border-radius: 15px;
+}
+
+
+.color-label {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: #514a70;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px;
+}
+
+.color-label input {
+  width: 100%;
+  height: 42px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: transparent;
 }
